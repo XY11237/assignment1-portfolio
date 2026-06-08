@@ -53,3 +53,9 @@ footer {
   background-color: #222;
   color: white;
 }
+
+.about-content {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}

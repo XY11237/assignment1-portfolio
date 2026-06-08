@@ -129,3 +129,85 @@ footer {
 .artwork-grid a:hover {
     text-decoration: underline;
 }
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.skill-list span {
+  background-color: #EAF2FF;
+  color: #3f347f;
+  border: 1px solid #9A91F2;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+form {
+  max-width: 520px;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b9b9c9;
+  border-radius: 6px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.checkbox-row input {
+  width: auto;
+}
+
+.checkbox-row label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: #9A91F2;
+  color: white;
+}
+
+button[type="reset"] {
+  background-color: #EAF2FF;
+  color: #3f347f;
+}

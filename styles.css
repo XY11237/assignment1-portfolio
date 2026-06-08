@@ -59,3 +59,26 @@ footer {
   gap: 24px;
   align-items: flex-start;
 }
+
+@media (max-width: 600px) {
+  header {
+    padding: 24px 16px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  .about-content {
+    flex-direction: column;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}

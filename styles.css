@@ -1,0 +1,283 @@
+:root {
+    --moon-white: #EAF2FF;
+    --star-purple: #9A91F2;
+    --deep-purple: #3f347f;
+    --text-color: #22223b;
+    --soft-gray: #6b7280;
+    --card-white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background-color: var(--moon-white);
+    padding: 28px 40px;
+    border-bottom: 3px solid rgba(154, 145, 242, 0.35);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: var(--star-purple);
+    text-decoration: underline;
+}
+
+header h1 {
+    color: var(--star-purple);
+    font-size: 1.9rem;
+    margin: 0;
+}
+
+header p {
+    color: var(--soft-gray);
+    font-size: 1.4rem;
+    margin: 4px 0 0;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: var(--deep-purple);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 200px;
+    width: 100%;
+    border-radius: 8px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px;
+    background-color: var(--star-purple);
+    color: white;
+}
+
+footer a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.about-content {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 28px 20px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .artwork-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.artwork-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.artwork-grid figure {
+    margin: 0;
+    background-color: #EAF2FF;
+    border: 1px solid #9A91F2;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.artwork-grid img {
+    width: 100%;
+    max-width: none;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.artwork-grid figcaption {
+    padding: 12px;
+    text-align: center;
+}
+
+.artwork-grid figcaption strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #3f347f;
+}
+
+.artwork-grid a {
+    color: #3f347f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.artwork-grid a:hover {
+    text-decoration: underline;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.skill-list span {
+    background-color: #EAF2FF;
+    color: #3f347f;
+    border: 1px solid #9A91F2;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+form {
+    max-width: 520px;
+}
+
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b9b9c9;
+    border-radius: 6px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.checkbox-row input {
+    width: auto;
+}
+
+.checkbox-row label {
+    margin: 0;
+    font-weight: normal;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #9A91F2;
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: #EAF2FF;
+    color: #3f347f;
+}

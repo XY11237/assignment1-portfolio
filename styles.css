@@ -21,7 +21,7 @@ body {
 
 header {
     background-color: var(--moon-white);
-    padding: 40px 48px 28px;
+    padding: 28px 40px;
     border-bottom: 3px solid rgba(154, 145, 242, 0.35);
 }
 
@@ -34,7 +34,7 @@ header {
 
 nav {
     display: flex;
-    gap: 28px;
+    gap: 22px;
     flex-wrap: wrap;
 }
 
@@ -47,11 +47,12 @@ nav a {
 
 nav a:hover {
     color: var(--star-purple);
+    text-decoration: underline;
 }
 
 header h1 {
     color: var(--star-purple);
-    font-size: 3.5rem;
+    font-size: 2.5rem;
     margin: 0;
 }
 
@@ -66,10 +67,10 @@ nav {
 }
 
 nav a {
-    color: white;
+    color: var(--deep-purple);
     text-decoration: none;
-    margin: 0 12px;
     font-weight: bold;
+    font-size: 1rem;
 }
 
 main {
